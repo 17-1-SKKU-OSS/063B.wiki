@@ -1,4 +1,4 @@
-watabou가 만든 인디게임.
+[watabou](http://pixeldungeon.watabou.ru/)가 만든 인디게임.
 
 [로그라이크](https://namu.wiki/w/%EB%A1%9C%EA%B7%B8%EB%9D%BC%EC%9D%B4%ED%81%AC) 장르라고 하면 이런 게임을 말하는 것이다-라고 이야기해도 될 정도로 로그라이크의 정석을 따른다.
 
@@ -15,4 +15,4 @@ watabou가 만든 인디게임.
 > - 여러개의 작은 구역이 이어지는 방식의 맵
 > - 1번의 목숨
 
-픽셀 던전은 위의 모든 특징을 가지고 있기 때문에 픽셀 던전의 오픈소스를 활용해 우리가 만드는 Frozen Pixel Dungeon이 존재할 수 있다.
+픽셀 던전은 위의 모든 특징을 가지고 있기 때문에, 픽셀 던전의 오픈소스를 활용해서 우리가 만드는 Frozen Pixel Dungeon이 존재할 수 있다.
