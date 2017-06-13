@@ -1,3 +1,9 @@
+![픽던1](http://pixeldungeon.watabou.ru/screens/in_the_beginning.png)
+![픽던2](http://pixeldungeon.watabou.ru/screens/level_up.png)
+![픽던3](http://pixeldungeon.watabou.ru/screens/shop.png)
+![픽던4](http://pixeldungeon.watabou.ru/screens/tengu.png)
+![픽던5](http://pixeldungeon.watabou.ru/screens/death.png)
+
 [watabou](http://pixeldungeon.watabou.ru/)가 만든 인디게임.
 
 [로그라이크](https://namu.wiki/w/%EB%A1%9C%EA%B7%B8%EB%9D%BC%EC%9D%B4%ED%81%AC) 장르라고 하면 이런 게임을 말하는 것이다-라고 이야기해도 될 정도로 로그라이크의 정석을 따른다.
