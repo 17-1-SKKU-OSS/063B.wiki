@@ -4,11 +4,11 @@
 
 [watabou](http://pixeldungeon.watabou.ru/)의 [Pixel Dungeon](https://github.com/17-1-SKKU-OSS/063B/wiki/Pixel-Dungeon)을 이용해서 제작한 MOD인 [Frozen Pixel Dungeon](https://github.com/17-1-SKKU-OSS/063B/wiki/Frozen-Pixel-Dungeon)을 기획하는 팀입니다. 
 
- 팀원
+* 팀원
 
-* 박동준
+> * 박동준
 
-* 손민학
+> * 손민학
 
-* 구제성
+> * 구제성
 
