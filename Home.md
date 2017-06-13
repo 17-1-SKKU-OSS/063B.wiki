@@ -2,4 +2,4 @@
 
 이곳은 무분별한 편집과 맹목적인 문서 추가를 환영합니다.
 
-watabou의 Pixel Dungeon을 이용해서 제작한 MOD인 Frozen Pixel Dungeon을 기획하는 팀입니다. 
+watabou의 [Pixel Dungeon](https://github.com/17-1-SKKU-OSS/063B/wiki/Pixel-Dungeon)을 이용해서 제작한 MOD인 [Frozen Pixel Dungeon](https://github.com/17-1-SKKU-OSS/063B/wiki/Frozen-Pixel-Dungeon)을 기획하는 팀입니다. 
